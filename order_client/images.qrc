@@ -1,0 +1,20 @@
+<RCC>
+    <qresource prefix="/">
+        <file>images/tdmj.png</file>
+        <file>images/mckr.png</file>
+        <file>images/mpdf.png</file>
+        <file>images/ljcr.png</file>
+        <file>images/baiqieji.png</file>
+        <file>images/huiguorou.png</file>
+        <file>images/liangbandoupi.png</file>
+        <file>images/liangbanhuasheng.png</file>
+        <file>images/mifenrou.png</file>
+        <file>images/ningdurouwan.png</file>
+        <file>images/shousiji.png</file>
+        <file>images/shuizhuroupian.png</file>
+        <file>images/sixingwangyue.png</file>
+        <file>images/wanglaoji.png</file>
+        <file>images/yibao.png</file>
+        <file>images/background.png</file>
+    </qresource>
+</RCC>

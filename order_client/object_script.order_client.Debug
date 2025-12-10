@@ -1,0 +1,15 @@
+debug/food_item.o
+debug/main.o
+debug/first_ui.o
+debug/orderinfowindow.o
+debug/orderwindow.o
+debug/second_ui.o
+debug/tcpconnectwindow.o
+debug/qrc_images.o
+debug/qrc_style.o
+debug/moc_first_ui.o
+debug/moc_food_item.o
+debug/moc_orderinfowindow.o
+debug/moc_orderwindow.o
+debug/moc_second_ui.o
+debug/moc_tcpconnectwindow.o

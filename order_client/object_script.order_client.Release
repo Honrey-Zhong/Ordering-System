@@ -1,0 +1,15 @@
+release/food_item.o
+release/main.o
+release/first_ui.o
+release/orderinfowindow.o
+release/orderwindow.o
+release/second_ui.o
+release/tcpconnectwindow.o
+release/qrc_images.o
+release/qrc_style.o
+release/moc_first_ui.o
+release/moc_food_item.o
+release/moc_orderinfowindow.o
+release/moc_orderwindow.o
+release/moc_second_ui.o
+release/moc_tcpconnectwindow.o
